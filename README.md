@@ -5,8 +5,7 @@ with AI while keeping judgment, craft, and responsibility in the loop.
 
 Read it: https://ai-driven-development.org
 
-Published on May 8, 2026. Launched publicly on June 5, 2026, at the TechReady
-keynote in Nantes.
+Published on May 8, 2026.
 
 ## What This Is
 
