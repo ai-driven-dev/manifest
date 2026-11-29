@@ -5,6 +5,9 @@ with AI while keeping judgment, craft, and responsibility in the loop.
 
 Read it: https://ai-driven-development.org
 
+Published on May 8, 2026. Launched publicly on June 5, 2026, at the TechReady
+keynote in Nantes.
+
 ## What This Is
 
 This repository is the source of truth for the manifesto and its signatories.
@@ -16,7 +19,8 @@ It contains:
 - the small Astro site that publishes the manifesto
 
 This is not a framework, a certification, or a product. It is a shared text
-for practitioners.
+for practitioners. Its practical companion is the separate
+[AI-Driven Dev Framework](https://github.com/ai-driven-dev/framework).
 
 ## Sign
 

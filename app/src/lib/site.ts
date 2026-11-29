@@ -11,6 +11,8 @@ export const SITE = {
   repoUrl: 'https://github.com/ai-driven-dev/manifest',
   signUrl: 'https://github.com/ai-driven-dev/manifest/issues/new?template=signature.yml',
   publishedDate: '2026-05-08',
+  launchDate: '2026-06-05',
+  launchEvent: 'TechReady, Nantes',
   modifiedDate: '2026-07-20',
   indexNowKey: 'a1f401c8d1e64cb99fbe0d7f4a462026',
   themeLight: 'oklch(0.972 0.008 82)',
