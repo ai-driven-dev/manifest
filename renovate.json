@@ -21,16 +21,17 @@
   "automergeType": "branch",
   "platformAutomerge": false,
   "ignoreTests": false,
+  "minimumReleaseAge": "7 days",
   "labels": [
     "dependencies"
   ],
   "packageRules": [
     {
-      "description": "Trois jours d'attente sur toute version npm : security:minimumReleaseAgeNpm n'attend pas pour les mises à jour dans la plage (rangeStrategy bump).",
+      "description": "Sept jours d'attente sur toute version npm : security:minimumReleaseAgeNpm n'attend pas pour les mises à jour dans la plage (rangeStrategy bump).",
       "matchDatasources": [
         "npm"
       ],
-      "minimumReleaseAge": "3 days"
+      "minimumReleaseAge": "7 days"
     },
     {
       "description": "Un seul lot hebdomadaire, tous gestionnaires confondus : une mise à jour isolée ne doit pas occuper seule l'unique branche autorisée.",
