@@ -1,6 +1,9 @@
 ---
+import { SITE } from '~/lib/site';
+
 const REPO = 'https://github.com/ai-driven-dev/manifest';
-const YEAR = 2026;
+const formatDate = (iso: string) =>
+  new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${iso}T00:00:00Z`));
 ---
 <footer class="doc-footer">
   <nav class="footer-nav" aria-label="Footer">
@@ -13,5 +16,7 @@ const YEAR = 2026;
     <a class="footer-link footer-link-text" href="/privacy">Privacy</a>
     <a class="footer-link footer-link-text" href="/feed.xml">Feed</a>
   </nav>
-  <span class="footer-year">{YEAR}</span>
+  <p class="footer-year">
+    Published <time datetime={SITE.publishedDate}>{formatDate(SITE.publishedDate)}</time>
+  </p>
 </footer>
