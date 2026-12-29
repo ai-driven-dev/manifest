@@ -36,6 +36,12 @@ jobs:
           cache-dependency-path: app/package-lock.json
       - run: npm ci
       - run: npm run build
+      - name: Check that the built server starts
+        run: |
+          HOST=127.0.0.1 PORT=4321 node dist/server/entry.mjs &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          curl --fail --silent --show-error --retry 5 --retry-connrefused --retry-delay 1 --max-time 10 http://127.0.0.1:4321/ -o /dev/null
       - run: npx tsc --noEmit
       - run: npm test
       - run: node --test ../.github/scripts/read-signature-request.test.js

@@ -2,5 +2,14 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["github>ai-driven-dev/.github//renovate-config"],
   "platformAutomerge": true,
-  "rebaseWhen": "behind-base-branch"
+  "rebaseWhen": "behind-base-branch",
+  "packageRules": [
+    {
+      "description": "The Node adapter declares a peer range on Astro. Update the server pair together.",
+      "matchPackageNames": ["astro", "@astrojs/node"],
+      "groupName": "Astro and Node adapter",
+      "groupSlug": "astro-server",
+      "separateMajorMinor": false
+    }
+  ]
 }
