@@ -24,8 +24,8 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "@astrojs/node": "10.1.4",
-    "astro": "6.4.8"
+    "@astrojs/node": "11.2.3",
+    "astro": "7.5.4"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.1",
