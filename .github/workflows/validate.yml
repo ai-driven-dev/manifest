@@ -3,7 +3,7 @@ name: Validate
 on:
   pull_request:
   push:
-    branches: [main, "renovate/**"]
+    branches: [main]
 
 permissions:
   contents: read
